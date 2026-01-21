@@ -1,0 +1,24 @@
+.{
+    .name = .zRlProbe,
+    .version = "0.0.0",
+    .fingerprint = 0x4373d2bd44c5c85a,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .raylib = .{
+            .url = "git+https://github.com/raysan5/raylib#0bcf79ce287d6180cedf7422c8a947e61247e81e",
+            .hash = "raylib-5.6.0-dev-whq8uO6aDAXjIpZGy2UYNoRzPAEKMo2cP1HVw_dvaBhE",
+        },
+        .raygui = .{
+            .url = "git+https://github.com/raysan5/raygui.git#master",
+            .hash = "N-V-__8AAAUbbwAyGfUFGlkeuuh6B8_Z5fqaMD75ZfGwY5A6",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        // For example...
+        //"LICENSE",
+        //"README.md",
+    },
+}
